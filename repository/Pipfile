@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+betterproto = ">=2.0.0b6"   # for sigstore-protobuf-specs
+cryptography = ">= 37.0.0"  # for tuf
+hvac = "==2.3.0"
+requests = "==2.32.3"
+sigstore-protobuf-specs = "==0.3.2"
+tuf = "==5.1.0"
+
+[dev-packages]
+types-requests = "==2.32.0.20241016"
+
+[requires]
+python_version = "3.13"

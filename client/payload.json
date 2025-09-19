@@ -1,0 +1,15 @@
+{
+    "_type": "https://in-toto.io/Statement/v1",
+    "subject": [
+        {
+            "name": "registry.example.com/my-project/my-image",
+            "digest": {
+                "sha256": "80db257aea3f775151b2a11a68691024e302f327849d2deda11c7bda926963b0"
+            }
+        }
+    ],
+    "predicateType": "https://in-toto.io/attestation/release/v0.1",
+    "predicate": {
+        "purl": "pkg:oci/my-image@sha256%3Afedcba09?repository_url=registry.example.com/my-project/my-image&tag=v1.2.3"
+    }
+}
